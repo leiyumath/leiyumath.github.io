@@ -5,6 +5,8 @@
   --muted: #b0bbb2;
   --accent: #a9d1b7;
   --divider: #46574c;
+  --photo-max-width: 352px;
+  --photo-mobile-width: 272px;
 }
 
 .site-photo-link--light {
@@ -16,7 +18,6 @@
 }
 
 .site-photo-link--dark .site-photo {
-  width: 93.75%;
   aspect-ratio: 15 / 16;
-  margin-inline: auto;
+  object-position: 50% 18%;
 }
