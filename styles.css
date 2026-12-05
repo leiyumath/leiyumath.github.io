@@ -41,7 +41,8 @@ a:hover,
 }
 
 a:focus-visible,
-.theme-toggle:focus-visible {
+.theme-toggle:focus-visible,
+.earlier-talks summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -173,6 +174,26 @@ li + li {
 .section {
   margin-bottom: 2.2rem;
   overflow-wrap: anywhere;
+}
+
+.earlier-talks {
+  margin-top: 0.75rem;
+}
+
+.earlier-talks summary {
+  width: fit-content;
+  padding-block: 0.2rem;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.earlier-talks summary + h3 {
+  margin-top: 0.75rem;
+}
+
+.earlier-talks[open] .earlier-talks-show,
+.earlier-talks:not([open]) .earlier-talks-hide {
+  display: none;
 }
 
 .site-footer {
