@@ -42,7 +42,8 @@ a:hover,
 
 a:focus-visible,
 .theme-toggle:focus-visible,
-.earlier-talks summary:focus-visible {
+.earlier-talks > summary:focus-visible,
+.talk-entry > summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -177,23 +178,69 @@ li + li {
 }
 
 .talk-notes-note {
-  margin-top: 0.75rem;
+  margin-bottom: 0.9rem;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.talk-parts {
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.talk-entry > summary {
+  display: block;
+  cursor: pointer;
+}
+
+.talk-entry > summary::-webkit-details-marker {
+  display: none;
+}
+
+.talk-entry > summary > cite {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.16em;
+}
+
+.talk-entry-body {
+  margin-block-start: 0.35rem;
+  padding-inline-start: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.talk-entry-body a:has(math) {
+  text-underline-offset: 0.24em;
+}
+
+.talk-sessions {
+  margin: 0;
+  list-style: none;
+}
+
+.talk-sessions > li + li {
+  margin-top: 0.2rem;
+}
+
+.talk-reference {
+  margin-bottom: 0.45rem;
 }
 
 .earlier-talks {
   margin-top: 0.75rem;
 }
 
-.earlier-talks summary {
+.earlier-talks > summary {
   width: fit-content;
   padding-block: 0.2rem;
   color: var(--accent);
   cursor: pointer;
 }
 
-.earlier-talks summary + ul {
+.earlier-talks > summary + h3 {
   margin-top: 0.75rem;
 }
 

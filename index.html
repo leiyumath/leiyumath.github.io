@@ -9,7 +9,7 @@
       content="Lei Yu's personal homepage: mathematics, notes, and academic information."
     >
     <title>Lei Yu's Personal Homepage</title>
-    <link rel="stylesheet" href="styles.css?v=20261204-3">
+    <link rel="stylesheet" href="styles.css?v=20261205-8">
     <link id="dark-theme" rel="stylesheet" href="dark.css?v=20261202-7" media="(prefers-color-scheme: dark)">
     <script>
       (() => {
@@ -161,81 +161,147 @@
       </section>
 
       <section class="section" aria-labelledby="talks">
-        <h2 id="talks">Talks</h2>
-
-        <h3>2026</h3>
-        <ul>
-          <li>
-            <time datetime="2026-11-30">Nov. 30</time>:
-            <cite><a href="assets/talk-notes/p-adic-automorphic-forms.pdf" type="application/pdf"><math><mi>p</mi></math>-adic automorphic forms</a></cite> ·
-            Completed Cohomology Learning Seminar, Purdue University.
-          </li>
-          <li>
-            <time datetime="2026-11-23">Nov. 23</time>:
-            <cite><a href="assets/talk-notes/tannakian-formalism-and-prismatic-f-crystals.pdf" type="application/pdf">Tannakian formalism and prismatic <math><mi>F</mi></math>-crystals</a></cite> ·
-            Learning Seminar on the Reduction of Crystalline Representation, Purdue University.
-          </li>
-          <li>
-            <time datetime="2026-11-02">Nov. 2</time>:
-            <cite><a href="assets/talk-notes/completed-cohomology-and-perfectoid-shimura-varieties.pdf" type="application/pdf">Completed cohomology and perfectoid Shimura varieties: an introduction</a></cite> ·
-            Completed Cohomology Learning Seminar, Purdue University.
-          </li>
-          <li>
-            <time datetime="2026-05-06">May 6</time>:
-            <cite><a href="assets/talk-notes/prismatization.pdf" type="application/pdf">The Cartier-Witt stack and prismatization: an introduction</a></cite> ·
-            Student Algebra Seminar, University of Kansas.
-          </li>
-          <li>
-            <time datetime="2026-04-29">Apr. 29</time>:
-            <cite><a
-              href="assets/talk-notes/prismatic-cohomology-in-characteristic-p-and-in-general.pdf"
-              type="application/pdf"
-            >Prismatic cohomology in characteristic <math><mi>p</mi></math> and in the general smooth case</a></cite> ·
-            Student Algebra Seminar, University of Kansas.
-          </li>
-        </ul>
+        <h2 id="talks">Expository Talks</h2>
 
         <p class="talk-notes-note">
           The linked PDFs are my handwritten notes for expository talks on work by other authors.
           For a full treatment, see the papers discussed in the talks.
         </p>
 
+        <h3>2026</h3>
+        <ul class="talk-list">
+          <li>
+            <details class="talk-entry">
+              <summary>
+                <time datetime="2026-11-02">Nov. 2</time> and <time datetime="2026-11-30">30</time>:
+                <cite><math><mi>p</mi></math>-adic automorphic forms</cite> ·
+                Completed Cohomology Learning Seminar, Purdue University.
+              </summary>
+              <div class="talk-entry-body">
+                <p class="talk-reference">
+                  <strong>Main reference.</strong>
+                  Peter Scholze,
+                  <cite><a href="https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n3-p03-p.pdf#page=72">On torsion in the cohomology of locally symmetric varieties</a></cite>,
+                  § 4.
+                </p>
+                <ul class="talk-sessions" role="list">
+                  <li>
+                    Talk 0 · <a href="assets/talk-notes/completed-cohomology-and-perfectoid-shimura-varieties.pdf"
+                      type="application/pdf">Completed cohomology and perfectoid Shimura varieties: an introduction</a>
+                  </li>
+                  <li>
+                    Talk I · <a href="assets/talk-notes/p-adic-automorphic-forms.pdf"
+                      type="application/pdf"><math><mi>p</mi></math>-adic automorphic forms</a>
+                  </li>
+                </ul>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="talk-entry">
+              <summary>
+                <time datetime="2026-11-23">Nov. 23</time>:
+                <cite>Tannakian formalism and prismatic <math><mi>F</mi></math>-crystals</cite> ·
+                Learning Seminar on the Reduction of Crystalline Representation, Purdue University.
+              </summary>
+              <div class="talk-entry-body">
+                <p class="talk-reference">
+                  <strong>Main reference.</strong>
+                  Bhargav Bhatt, Toby Gee, and Mark Kisin,
+                  <cite><a href="https://arxiv.org/html/2607.08660v1">Reduction modulo <math><mi>p</mi></math> of crystalline Galois representations via <math><msub><mi>μ</mi><mi>p</mi></msub></math>-equivariance</a></cite>.
+                  The talk covers Theorem 4.9.9 and introduces the definitions used in the statement of Theorem 5.5.6.
+                </p>
+                <p>
+                  <a href="assets/talk-notes/tannakian-formalism-and-prismatic-f-crystals.pdf"
+                    type="application/pdf">Notes (PDF)</a>
+                </p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="talk-entry">
+              <summary>
+                <time datetime="2026-04-22">Apr. 22</time>, <time datetime="2026-04-29">29</time>, and
+                <time datetime="2026-05-06">May 6</time>:
+                <cite>Introduction to prismatic cohomology</cite> ·
+                Student Algebra Seminar, University of Kansas.
+              </summary>
+              <div class="talk-entry-body">
+                <p class="talk-reference">
+                  <strong>Main reference.</strong>
+                  Johannes Anschütz, <cite>Introduction to Prismatic Cohomology</cite>, 2023 IHES Summer School.
+                  <a href="https://www.youtube.com/watch?v=Pt2yNnYchZo">Lecture I</a> ·
+                  <a href="https://www.youtube.com/watch?v=d298VIV9slc">Lecture II</a> ·
+                  <a href="https://www.youtube.com/watch?v=tQvaC_a73Zw">Lecture III</a>
+                </p>
+                <ul class="talk-sessions" role="list">
+                  <li>
+                    Talk I · <a href="assets/talk-notes/prismatic-cohomology-in-characteristic-zero.pdf"
+                      type="application/pdf">Prismatic cohomology in characteristic <math><mn>0</mn></math></a>
+                  </li>
+                  <li>
+                    Talk II · <a href="assets/talk-notes/prismatic-cohomology-in-characteristic-p-and-in-general.pdf"
+                      type="application/pdf">Prismatic cohomology in characteristic <math><mi>p</mi></math> and in the general smooth case</a>
+                  </li>
+                  <li>
+                    Talk III · <a href="assets/talk-notes/prismatization.pdf"
+                      type="application/pdf">The Cartier-Witt stack and prismatization: an introduction</a>
+                  </li>
+                </ul>
+              </div>
+            </details>
+          </li>
+        </ul>
+
         <details class="earlier-talks">
           <summary>
-            <span class="earlier-talks-show">Show earlier talks (4)</span>
+            <span class="earlier-talks-show">Show earlier talks</span>
             <span class="earlier-talks-hide">Hide earlier talks</span>
           </summary>
 
-          <ul>
+          <h3 id="miscellaneous-talks">Miscellaneous</h3>
+          <ul class="talk-list">
             <li>
-              <time datetime="2026-04-22">Apr. 22</time>:
-              <cite><a
-                href="assets/talk-notes/prismatic-cohomology-in-characteristic-zero.pdf"
-                type="application/pdf"
-              >Prismatic cohomology in characteristic <math><mn>0</mn></math></a></cite> ·
-              Student Algebra Seminar, University of Kansas.
-            </li>
-          </ul>
-
-          <h3>2025</h3>
-          <ul>
-            <li>
-              <time datetime="2025-09-26">Sept. 26</time>,
+              <time datetime="2025-09-19">Sept. 19</time>,
+              <time datetime="2025-09-26">26</time>,
               <time datetime="2025-10-03">Oct. 3</time>,
               <time datetime="2025-10-10">10</time>,
               <time datetime="2025-10-17">17</time>, and
-              <time datetime="2025-11-07">Nov. 7</time>:
-              Student Learning Seminar on Grothendieck Duality, University of Kansas.
+              <time datetime="2025-11-07">Nov. 7, 2025</time>:
+              Student Learning Seminar on Derived Categories of Schemes, University of Kansas.
+              <p class="talk-parts">
+                <a href="assets/talk-notes/derived-categories-of-schemes-talk-1.pdf"
+                  type="application/pdf" aria-label="Talk I notes (September 19, PDF)">Talk I</a> ·
+                <a href="assets/talk-notes/derived-categories-of-schemes-talk-2.pdf"
+                  type="application/pdf" aria-label="Talk II notes (September 26, PDF)">Talk II</a> ·
+                <a href="assets/talk-notes/derived-categories-of-schemes-talk-3.pdf"
+                  type="application/pdf" aria-label="Talk III notes (October 3, PDF)">Talk III</a> ·
+                <a href="assets/talk-notes/derived-categories-of-schemes-talk-4.pdf"
+                  type="application/pdf" aria-label="Talk IV notes (October 10, PDF)">Talk IV</a> ·
+                <a href="assets/talk-notes/derived-categories-of-schemes-talk-5-and-6.pdf"
+                  type="application/pdf" aria-label="Talk V and VI notes (October 17 and November 7, PDF)">Talk V and VI</a>
+              </p>
             </li>
             <li>
-              <time datetime="2025-10-28">Oct. 28</time>:
-              <cite>An introduction to the Weil conjectures</cite> ·
+              <time datetime="2025-10-28">Oct. 28, 2025</time>:
+              <cite><a href="assets/talk-notes/weil-conjectures.pdf"
+                type="application/pdf">An introduction to the Weil conjectures</a></cite> ·
               Student Algebra Seminar, University of Kansas.
             </li>
             <li>
-              <time datetime="2025-05-02">May 2</time>:
-              <cite>Galois groups and fundamental groups</cite> ·
+              <time datetime="2025-05-02">May 2, 2025</time>:
+              <cite><a href="assets/talk-notes/galois-groups-and-fundamental-groups.pdf"
+                type="application/pdf">Galois groups and fundamental groups</a></cite> ·
               GSO Seminar, University of Kansas.
+            </li>
+            <li>
+              <time datetime="2025-02-07">Feb. 7</time> and <time datetime="2025-02-14">14, 2025</time>:
+              <cite>Base change and permanence properties of morphisms of schemes</cite> ·
+              Student Algebra Seminar, University of Kansas.
+              <p class="talk-parts">
+                <a href="assets/talk-notes/base-change-and-permanence-properties.pdf"
+                  type="application/pdf" aria-label="Talk I and II notes (February 7 and 14, PDF)">Talk I and II</a>
+              </p>
             </li>
           </ul>
         </details>
