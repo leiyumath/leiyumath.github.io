@@ -176,6 +176,12 @@ li + li {
   overflow-wrap: anywhere;
 }
 
+.talk-notes-note {
+  margin-top: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .earlier-talks {
   margin-top: 0.75rem;
 }
