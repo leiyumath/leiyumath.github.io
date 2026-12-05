@@ -183,12 +183,6 @@ li + li {
   font-size: 0.9rem;
 }
 
-.talk-parts {
-  margin-top: 0.2rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
 .talk-entry > summary {
   display: block;
   cursor: pointer;
